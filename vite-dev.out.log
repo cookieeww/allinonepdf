@@ -1,0 +1,21 @@
+
+> allinonepdf@0.0.0 dev
+> vite --host 127.0.0.1
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m812[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5174[22m/allinonepdf/[39m
+[2m9:18:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/global.css, /src/components/ToolWorkspace.jsx[22m
+[2m9:18:29 PM[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33mjspdf[32m[39m
+[2m9:18:29 PM[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m9:18:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ToolCard.jsx, /src/styles/global.css[22m
+[2m9:18:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ToolCard.jsx, /src/styles/global.css[22m
+[2m9:19:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OrganiseWorkspace.jsx, /src/styles/global.css[22m
+[2m9:24:00 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ToolWorkspace.jsx, /src/styles/global.css[22m
+[2m9:24:07 PM[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33mxlsx, docx, pptxgenjs, html2canvas, mammoth[32m[39m
+[2m9:24:07 PM[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. r[2m9:32:15 PM[2m9:32:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ToolCard.jsx, /src/styles/gl[2m9:32:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/global.css, /src/components/ToolWorkspace.jsx[22m
+[2m9:32:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OrganiseWorkspace.jsx, /src/styles/global.css[22m
+[2m9:32:15 PM[2m9:32:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OrganiseWorkspace.jsx, /src/styles/gl[2m9:39:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/global.css, /src/components/ToolWorkspace.jsx[22m
+[2m9:39:20 PM[2m9:39:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/global.css, /src/components/OrganiseWorks[2m9:39:27 PM[2m9:39:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ToolWorkspace.jsx, /src/styles/gl[2m9:40:36 PM[2m9:40:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OrganiseWorkspace.jsx, /src/styles/global.css[22m
